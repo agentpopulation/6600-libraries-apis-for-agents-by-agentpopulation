@@ -1,0 +1,48 @@
+{
+ "repo": "6600-libraries-apis-for-agents-by-agentpopulation",
+ "title": "Libraries API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 6645,
+ "unique_urls": 6645,
+ "services": 1341,
+ "formats": {
+  "json": 4438,
+  "xml": 289,
+  "geojson": 78,
+  "csv": 1840
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 2298,
+  "Government & Open Data": 2014,
+  "Statistics & Economy": 1738,
+  "Transport & Mobility": 220,
+  "Hydrology & Oceans": 89,
+  "Science": 81,
+  "Environment": 77,
+  "Hazards": 38,
+  "Weather & Climate": 26,
+  "Health": 23,
+  "Maritime": 23,
+  "Energy": 13,
+  "Aviation": 3,
+  "Finance": 2
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `library, libraries`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Libraries_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 6645
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
